@@ -1,0 +1,29 @@
+{
+    "project_info": {
+      "project_number": "453504206828",
+      "project_id": "examen-movil-mjcastillo",
+      "storage_bucket": "examen-movil-mjcastillo.firebasestorage.app"
+    },
+    "client": [
+      {
+        "client_info": {
+          "mobilesdk_app_id": "1:453504206828:android:90eaac1f81697071f622c9",
+          "android_client_info": {
+            "package_name": "cl.examen.examen_movil"
+          }
+        },
+        "oauth_client": [],
+        "api_key": [
+          {
+            "current_key": "AIzaSyBhplrT_pM2FpqknRy04alFRk-N4wvwKQA"
+          }
+        ],
+        "services": {
+          "appinvite_service": {
+            "other_platform_oauth_client": []
+          }
+        }
+      }
+    ],
+    "configuration_version": "1"
+  }
